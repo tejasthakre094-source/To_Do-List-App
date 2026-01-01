@@ -1,0 +1,68 @@
+body{
+  background-image: url(../dark-blue-evening-rl-1920x1080.jpg);
+  
+}
+.to-do-list{
+  text-align: center;
+  margin-top: 100px;
+  font-weight: bold;
+}
+input[type="text"]{
+  font-size: 17px;
+  padding: 12px ;
+  font-family: 'Times New Roman', Times, serif;
+  border: 2px solid rgb(182, 176, 176);
+  border-radius: 5px;
+}
+button{
+  font-size: 15px;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  padding: 10px 20px ;
+  text-align: center;
+  font-weight: bold;
+  transition: 0.25s ease;
+}
+.add-button{
+  background-color: rgb(20, 165, 20);
+  font-size: 23px;
+}
+.add-button:hover{
+  background-color: rgb(12, 94, 12);
+}
+.delete-button{
+  background-color: rgb(255, 0, 0);
+  margin-left: 10px;
+}
+.delete-button:hover{
+  background-color: rgb(144, 10, 10);
+}.move-up-button{
+  background-color: rgb(22, 130, 246);
+  margin-left: 10px;
+}
+.move-up-button:hover{
+  background-color: rgb(12, 75, 142);
+}
+.move-down-button{
+  background-color: rgb(22, 130, 246);
+  margin-left: 10px;
+}
+.move-down-button:hover{
+  background-color: rgb(12, 75, 142);
+}
+ol{
+  padding: 0;
+}
+li{
+  padding: 8px;
+  margin-bottom: 5px;
+  background-color: rgb(233, 230, 230);
+  border-radius: 8px;
+  border: 2px dashed rgb(201, 199, 199);
+  display:  flex;
+  align-items: center;
+}
+.text{
+  flex: 1; /*imp property*/
+}
